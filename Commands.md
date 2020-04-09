@@ -52,7 +52,7 @@
 | docker rmi \<image ID\> | removes docker image |
 | docker rmi -f \<image ID\> | \<image name\>  | removes container and image |
 | docker inspect \<image_name\> |
-| docker system prune -a | removes all containers and images|
+| docker system prune -a | removes all containers and images |
 | docker stats /<container name /| id/> | displays memory and cpu stats |
 | docker logs /<container-name/> | checks the logs of a container |
 | docker logs -f <container-name> | checks the logs of a container live |
