@@ -1,2 +1,2 @@
 Welcome to the docker wiki!
-![](./images/docker-architecture.png)
+![](docker/images/docker-architecture.png)
