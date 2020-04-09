@@ -3,4 +3,4 @@ This repo shows how to create a docker image, create a docker container and push
 The docker image will contain a simple spring boot runnable jar 
 
 ## Steps
-1. Create a simple Spring-Boot app
+1. Create a simple Spring-Boot app.  Refer to the [spring-boot repo](https://github.com/emacgithub/spring-boot)
