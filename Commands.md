@@ -19,15 +19,25 @@
 | docker run -p 8080:8080 mycustomerprofile | runs docker container.  maps internal spring boot port 8080 to container port 8080 so it can be referenced |
 docker run -d -p 8080:8080 mycustomerprofile -> -d runs in background
 docker run -it ubuntu bash -> runs bash inside ubuntu container (do we need bash keyword?)
-docker run --name "MyUbuntu" -it ubuntu -->> pulls image from docker hub; gives it a name; creates and interactive container to run in
+docker run --name "MyUbuntu" -it ubuntu -->> pulls image from docker hub; gives it a name; creates and interactive container to run in |
 
-docker ps -> shows all containers that are running
-docker ps -a -> shows all container even those not running
+## PS Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| docker ps | shows all containers that are running |
+| docker ps -a | shows all container even those not running |
 
-docker container ls -> lists all containers running.  similar to docker ps
+## Container Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| docker container ls | lists all containers running.  similar to docker ps |
 
-docker stop <id>
-docker kill <name | id>  -->> forcefully stops container if stop not working?
+## Stop Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| docker stop <id> |
+| docker kill <name | id>  | forcefully stops container if stop not working? |
+
 docker attach <name | id> -->> puts u in the already started container. e.g. bash shell in ubuntu container
 docker start -i <container name | id> --> starts container in interactive mode.  eg. puts u in bash shell
 docker rm <id> -> delete container
