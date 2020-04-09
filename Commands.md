@@ -4,15 +4,14 @@
 
 | Command | Description |
 | --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| docker images | shows all images installed |
+| docker build  | Builds the docker image |
+| docker build . -t mycustomerprofile | gives an image name to the image we are building.  docker build <location of Dockerfile> |
 
 
-==== docker commands =====
-docker images -> shows all images installed
 
-docker build .
-docker build . -t mycustomerprofile ->-t gives an image name to the image we are building.  docker build <location of Dockerfile>
+
+
 docker build -t <image name>:<tag number> <dockerfile location>
 docker build -t myImage:1.0 . -> add tagging by replacing 1.0 with next version
 //---- build image with docker id used to login with docker hub so you can push it to dockerhub ----//
