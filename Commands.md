@@ -13,8 +13,10 @@
 | docker build -t nuttyoctopus/spring-boot-demo | build image with docker id used to login with docker hub so you can push it to dockerhub
 
 
-
-docker run -p 8080:8080 mycustomerprofile -> runs docker container.  maps internal spring boot port 8080 to container port 8080 so it can be referenced 
+## Run Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| docker run -p 8080:8080 mycustomerprofile | runs docker container.  maps internal spring boot port 8080 to container port 8080 so it can be referenced |
 docker run -d -p 8080:8080 mycustomerprofile -> -d runs in background
 docker run -it ubuntu bash -> runs bash inside ubuntu container (do we need bash keyword?)
 docker run --name "MyUbuntu" -it ubuntu -->> pulls image from docker hub; gives it a name; creates and interactive container to run in
