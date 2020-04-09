@@ -7,7 +7,7 @@
 | docker images | shows all images installed |
 | docker build  | Builds the docker image |
 | docker build . -t mycustomerprofile | gives an image name to the image we are building.  docker build <location of Dockerfile> |
-| docker build -t <image name>:<tag number> <dockerfile location> | Builds the docker image with a tag number |
+| docker build -t \<image name\>:\<tag number\> \<dockerfile location\> | Builds the docker image with a tag number |
 
 
 
