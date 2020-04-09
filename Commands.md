@@ -6,12 +6,16 @@
 ## Build Commands
 | Command | Description | Example |
 | --- | --- | --- |
-| docker images | shows all images installed |
 | docker build  | Builds the docker image |
 | docker build . -t mycustomerprofile | gives an image name to the image we are building.  docker build <location of Dockerfile> |
 | docker build -t \<image name\>:\<tag number\> \<dockerfile location\> | Builds the docker image with a tag number | docker build -t myImage:1.0 |
 | docker build -t nuttyoctopus/spring-boot-demo | build image with docker id used to login with docker hub so you can push it to dockerhub
 
+## Images Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| docker images | shows all images installed |
+| docker image push <docker_login_id>/spring-boot-demo | push to docker hub: make sure you are signed in | make sure you create image with dockerhub id name |
 
 ## Run Commands
 | Command | Description | Example |
@@ -54,7 +58,6 @@ docker run --name "MyUbuntu" -it ubuntu -->> pulls image from docker hub; gives 
 | docker logs -f /<container-name/> | checks the logs of a container live |
 | docker build --build-arg JAR_FILE=build/libs/*.jar -t /<docker_login_id/>/spring-boot-demo |
 | docker login -u "<docker_login_id>" | will be prompted for password |
-| docker image push <docker_login_id>/spring-boot-demo | push to docker hub: make sure you are signed in | make sure you create image with dockerhub id name |
 | docker push /<docker_login_id/>/spring-boot-demo:tagname | push a new version of the image.  replace tagname with versioning |
 
 
@@ -78,8 +81,10 @@ docker run --name "MyUbuntu" -it ubuntu -->> pulls image from docker hub; gives 
 | docker volume rm |
 | docker volume prune |
 
-
-docker-machine -v -> gets version of docker swarm 
+## Docker Machine (Docker Swarm) Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| docker-machine -v | gets version of docker swarm |
 
 
 curl http://localhost:8080
