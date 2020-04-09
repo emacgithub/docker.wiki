@@ -1,1 +1,61 @@
-dccdd
+==== docker commands =====
+docker images -> shows all images installed
+
+docker build .
+docker build . -t mycustomerprofile ->-t gives an image name to the image we are building.  docker build <location of Dockerfile>
+docker build -t <image name>:<tag number> <dockerfile location>
+docker build -t myImage:1.0 . -> add tagging by replacing 1.0 with next version
+//---- build image with docker id used to login with docker hub so you can push it to dockerhub ----//
+docker build -t nuttyoctopus/spring-boot-demo
+
+docker run -p 8080:8080 mycustomerprofile -> runs docker container.  maps internal spring boot port 8080 to container port 8080 so it can be referenced 
+docker run -d -p 8080:8080 mycustomerprofile -> -d runs in background
+docker run -it ubuntu bash -> runs bash inside ubuntu container (do we need bash keyword?)
+docker run --name "MyUbuntu" -it ubuntu -->> pulls image from docker hub; gives it a name; creates and interactive container to run in
+
+docker ps -> shows all containers that are running
+docker ps -a -> shows all container even those not running
+
+docker container ls -> lists all containers running.  similar to docker ps
+
+docker stop <id>
+docker kill <name | id>  -->> forcefully stops container if stop not working?
+docker attach <name | id> -->> puts u in the already started container. e.g. bash shell in ubuntu container
+docker start -i <container name | id> --> starts container in interactive mode.  eg. puts u in bash shell
+docker rm <id> -> delete container
+
+docker pull <image name:tag> -> docker pull mysql -> pulls the docker image for mysql from docker hub. No tag means it pulls the lastest version
+
+docker rmi <image ID> -> removes docker image
+docker rmi -f <image ID> | <image name>  -> removes container and image
+
+docker inspect <image_name>
+
+docker system prune -a -> removes all containers and images
+
+docker stats <container name | id>  -->> displays memory and cpu stats
+
+docker logs <container-name> -> checks the logs of a container
+docker logs -f <container-name> -> checks the logs of a container live
+
+curl http://localhost:8080
+
+docker-compose -v  ->docker compose version.  
+docker-compose config -> validates the docker-compose.yml file
+docker-compose up -d -> starts all services in detached mode
+docker-compose ps -> same as docker ps
+docker-compose down -> stops all the services
+
+docker volume  //get information
+docker volume create
+docker volume ls
+docker volume inspect
+docker volume rm
+docker volume prune
+
+docker-machine -v -> gets version of docker swarm 
+
+docker build --build-arg JAR_FILE=build/libs/*.jar -t <docker_login_id>/spring-boot-demo
+docker login -u "<docker_login_id>" -> will be prompted for password
+docker image push <docker_login_id>/spring-boot-demo -> push to docker hub: make sure you are signed in -> make sure you create image with dockerhub id name
+docker push <docker_login_id>/spring-boot-demo:tagname -> push a new version of the image.  replace tagname with versioning
