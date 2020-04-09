@@ -5,7 +5,7 @@
 
 ## Build Commands
 | Command | Description | Example |
-| --- | --- |
+| --- | --- | --- |
 | docker images | shows all images installed |
 | docker build  | Builds the docker image |
 | docker build . -t mycustomerprofile | gives an image name to the image we are building.  docker build <location of Dockerfile> |
