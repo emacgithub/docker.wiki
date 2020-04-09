@@ -46,7 +46,7 @@
 | Command | Description | Example |
 | --- | --- | --- |
 | docker attach \<name | id\> | puts u in the already started container. e.g. bash shell in ubuntu container |
-| docker start -i \<container name | id\> | starts container in interactive mode.  eg. puts u in bash shell |
+| docker start -i \<container name \| id\> | starts container in interactive mode.  eg. puts u in bash shell |
 | docker rm \<id\> | delete container |
 | docker pull \<image name:tag\> | docker pull mysql | pulls the docker image for mysql from docker hub. No tag means it pulls the lastest version |
 | docker rmi \<image ID\> | removes docker image |
