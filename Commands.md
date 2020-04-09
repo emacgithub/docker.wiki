@@ -56,18 +56,24 @@ docker run --name "MyUbuntu" -it ubuntu -->> pulls image from docker hub; gives 
 
 
 
-docker-compose -v  ->docker compose version.  
-docker-compose config -> validates the docker-compose.yml file
-docker-compose up -d -> starts all services in detached mode
-docker-compose ps -> same as docker ps
-docker-compose down -> stops all the services
+## Docker Compose Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| docker-compose -v  | docker compose version. | 
+| docker-compose config | validates the docker-compose.yml file |
+| docker-compose up -d | starts all services in detached mode |
+| docker-compose ps | same as docker ps |
+| docker-compose down | stops all the services |
 
-docker volume  //get information
-docker volume create
-docker volume ls
-docker volume inspect
-docker volume rm
-docker volume prune
+## Docker Volume Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| docker volume | get information
+| docker volume create |
+| docker volume ls |
+| docker volume inspect |
+| docker volume rm |
+| docker volume prune |
 
 docker-machine -v -> gets version of docker swarm 
 
