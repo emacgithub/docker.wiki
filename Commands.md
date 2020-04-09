@@ -57,7 +57,7 @@
 | docker logs \<container-name\> | checks the logs of a container |
 | docker logs -f \<container-name\> | checks the logs of a container live |
 | docker build --build-arg JAR_FILE=build/libs/*.jar -t \<docker_login_id\>/spring-boot-demo |
-| docker login -u "\<docker_login_id\" | will be prompted for password |
+| docker login -u "<docker_login_id>" | will be prompted for password |
 | docker push \<docker_login_id\>/spring-boot-demo:tagname | push a new version of the image.  replace tagname with versioning |
 
 
