@@ -4,7 +4,7 @@
 # Commands
 
 ## Build Commands
-| Command | Description | Example
+| Command | Description | Example |
 | --- | --- |
 | docker images | shows all images installed |
 | docker build  | Builds the docker image |
