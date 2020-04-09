@@ -1,4 +1,2 @@
 Welcome to the docker wiki!
-[[images/docker-architectue.png]]
-
-![](docker/images/docker-architectue.png)
+![Alt attribute text Here](images/docker-architectue.png)
