@@ -10,14 +10,9 @@
 | docker build  | Builds the docker image |
 | docker build . -t mycustomerprofile | gives an image name to the image we are building.  docker build <location of Dockerfile> |
 | docker build -t \<image name\>:\<tag number\> \<dockerfile location\> | Builds the docker image with a tag number | docker build -t myImage:1.0 |
+| docker build -t nuttyoctopus/spring-boot-demo | build image with docker id used to login with docker hub so you can push it to dockerhub
 
 
-
-
-
-docker build -t myImage:1.0 . -> add tagging by replacing 1.0 with next version
-//---- build image with docker id used to login with docker hub so you can push it to dockerhub ----//
-docker build -t nuttyoctopus/spring-boot-demo
 
 docker run -p 8080:8080 mycustomerprofile -> runs docker container.  maps internal spring boot port 8080 to container port 8080 so it can be referenced 
 docker run -d -p 8080:8080 mycustomerprofile -> -d runs in background
