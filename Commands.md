@@ -1,7 +1,9 @@
 
 
 
+# Commands
 
+## Build Commands
 | Command | Description |
 | --- | --- |
 | docker images | shows all images installed |
