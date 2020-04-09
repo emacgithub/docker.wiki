@@ -54,7 +54,7 @@
 | docker inspect \<image_name\> |
 | docker system prune -a | removes all containers and images|
 | docker stats /<container name /| id/> | displays memory and cpu stats |
-| docker logs <container-name> | checks the logs of a container |
+| docker logs /<container-name/> | checks the logs of a container |
 | docker logs -f <container-name> | checks the logs of a container live |
 | docker build --build-arg JAR_FILE=build/libs/*.jar -t /<docker_login_id/>/spring-boot-demo |
 | docker login -u "<docker_login_id>" | will be prompted for password |
