@@ -9,8 +9,9 @@ When a developer creates a Dockerfile it is used to create a docker image.  A do
 3. Push the docker image to a repository like DockerHub or artifactory
 4. A docker pull from docker hub can be use to obtain the docker image in and environment to run the container using docker run 
 
-## image 2
+## Docker vs VM
+* Docker is extremely light weight compared to Virtual Machines because they don't need a guest operating system
 ![](images/dockerfile-2.png)
 
-## image 3
+## Docker File Template to Create Docker Image
 ![](images/dockerfile-3.png)
