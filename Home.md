@@ -9,6 +9,14 @@ The docker image will contain a simple spring boot runnable jar
 
 3. Once spring boot app is configured.  In the project directory run `./gradlew build`.  This will create an executable jar file for the spring boot application in the `build/libs` folder
 
-3. Create a [Dockerfile](https://github.com/emacgithub/docker/wiki/Dockerfile) to build an image for the spring-boot application
+4. Create a [Dockerfile](https://github.com/emacgithub/docker/wiki/Dockerfile) to build an image for the spring-boot application
 
+5. Create the docker image
+   `docker build . -t nuttyoctopus/spring-boot-spring-mvc`
+
+6. Run the docker image
+   `docker run -p 8080:8080 nuttyoctopus/spring-boot-spring-mvc`
+
+7. Test the spring-boot container
+   `localhost:8080/hello
 
