@@ -18,5 +18,5 @@ The docker image will contain a simple spring boot runnable jar
    `docker run -p 8080:8080 nuttyoctopus/spring-boot-spring-mvc`
 
 7. Test the spring-boot container
-   `localhost:8080/hello
+   `localhost:8080/hello`
 
