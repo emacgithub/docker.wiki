@@ -25,5 +25,6 @@ The docker image will contain a simple spring boot runnable jar
 7. Test the spring-boot container
    From the command line: `curl http://localhost:8080/hello` or from the web browser: `localhost:8080/hello`
 
-8. Push your image to dockerhub
+8. Push your image to dockerhub: `docker image push nuttyoctopus/spring-boot-spring-mvc`
+   * This will push your spring-boot-spring-mvc to your docker hub repo named nuttyoctopus
 
