@@ -1,6 +1,6 @@
 Docker Architecture
 
-When a developer creates a Dockerfile it is used to create and docker image.  A docker image is a template to create a docker container
+When a developer creates a Dockerfile it is used to create a docker image.  A docker image is a template to create a docker container
 
 ![](images/docker-architecture.png)
 
