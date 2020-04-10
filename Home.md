@@ -9,7 +9,8 @@ The docker image will contain a simple spring boot runnable jar
 2. Create a simple Spring-Boot app.  
    * Refer to the [spring-boot repo](https://github.com/emacgithub/spring-boot2/wiki) to create.  We have a spring-boot app in this repo that was created using that repos documentation
 
-3. Once spring boot app has been created, in the project directory run `./gradlew build`.  
+3. Once spring boot app has been created, in the project directory run <br />
+   `./gradlew build`.  
    * This will create an executable jar file for the spring boot application in the `build/libs` folder
 
 4. Create a [Dockerfile](https://github.com/emacgithub/docker/wiki/Dockerfile) to build an image for the spring-boot application
@@ -26,9 +27,11 @@ The docker image will contain a simple spring boot runnable jar
     * `-p` maps the spring-mvc port of 8080 inside the docker container to the port 8080 outside the container so we can have access to it
 
 7. Test the spring-boot container
-   From the command line: `curl http://localhost:8080/hello` or from the web browser: `localhost:8080/hello`
+   * From the command line: `curl http://localhost:8080/hello` 
+   * From the web browser: `localhost:8080/hello`
 
-8. Push your image to [Dockerhub](https://hub.docker.com/): `docker image push nuttyoctopus/spring-boot-spring-mvc`
+8. Push your image to [Dockerhub](https://hub.docker.com/):<br />
+  `docker image push nuttyoctopus/spring-boot-spring-mvc`
    * This will push your spring-boot-spring-mvc to your docker hub repo named nuttyoctopus
    * You must have created a Dockerhub account and logged in in order to have permissions to push your image.
 
