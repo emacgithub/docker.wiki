@@ -4,6 +4,7 @@ The docker image will contain a simple spring boot runnable jar
 
 ## Steps to create and run a docker image
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop) on your laptop
+   * Docker Desktop will give you the ability to run docker commands
 
 2. Create a simple Spring-Boot app.  
    * Refer to the [spring-boot repo](https://github.com/emacgithub/spring-boot2/wiki) to create.  We have a spring-boot app in this repo that was created using that repos documentation
