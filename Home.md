@@ -36,6 +36,8 @@ The docker image will contain a simple spring boot runnable jar
    * This will push your spring-boot-spring-mvc to your docker hub repo named nuttyoctopus
    * You must have created a Dockerhub account and logged in in order to have permissions to push your image.
 
-9. Pull your image from Dockerhub
-   * To make sure it works first remove your current docker image from your machine first: `docker system prune -a` removes all images
-   * `docker pull nuttyoctopus/spring-boot-spring-mvc`
+9. Pull your image from [Dockerhub](https://hub.docker.com/)
+   * To make sure it works first remove your current docker image<br/>
+    `docker system prune -a` removes all images
+   * Now pull your docker image from Dockerhub<br/>
+    `docker pull nuttyoctopus/spring-boot-spring-mvc`
