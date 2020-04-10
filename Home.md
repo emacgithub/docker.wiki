@@ -14,14 +14,14 @@ The docker image will contain a simple spring boot runnable jar
 
 4. Create a [Dockerfile](https://github.com/emacgithub/docker/wiki/Dockerfile) to build an image for the spring-boot application
 
-5. Create the docker image
+5. Create the docker image <br /> 
    `docker build . -t nuttyoctopus/spring-boot-spring-mvc`
    * Run this command in the project folder where the Dockerfile exists
    * The `.` looks for the Dockerfile in the current directory.  If Dockerfile is in another folder you have to replace `.` with the path where the Dockerfile exists
    * `-t` gives the image the name of  `nuttyoctopus/spring-boot-spring-mvc`
    * `nuttyoctopus` needs to be your docker hub id so we can push it to docker hub
 
-6. Create a docker container from the docker image
+6. Create a docker container from the docker image <br /> 
    `docker run -p 8080:8080 nuttyoctopus/spring-boot-spring-mvc`
     * `-p` maps the spring-mvc port of 8080 inside the docker container to the port 8080 outside the container so we can have access to it
 
