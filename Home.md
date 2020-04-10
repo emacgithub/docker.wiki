@@ -21,7 +21,7 @@ The docker image will contain a simple spring boot runnable jar
    * `-t` gives the image the name of  `nuttyoctopus/spring-boot-spring-mvc`
    * `nuttyoctopus` needs to be your docker hub id so we can push it to docker hub
 
-6. Run the docker image
+6. Create a docker container from the docker image
    `docker run -p 8080:8080 nuttyoctopus/spring-boot-spring-mvc`
     * `-p` maps the spring-mvc port of 8080 inside the docker container to the port 8080 outside the container so we can have access to it
 
