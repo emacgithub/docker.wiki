@@ -1,2 +1,12 @@
-Welcome to the docker wiki!
-[[images/docker-architectue.png]]
+This repo shows how to create a docker image, create a docker container and push the image to docker hub.
+
+The docker image will contain a simple spring boot runnable jar 
+
+## Steps
+1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop) on your laptop
+
+2. Create a simple Spring-Boot app.  Refer to the [spring-boot repo](https://github.com/emacgithub/spring-boot2/wiki) to learn how to setup.  We will have a spring-boot app in this repo that follows that repos guidelines
+
+3. Create a [Dockerfile](https://github.com/emacgithub/docker/wiki/Dockerfile) to build an image for the spring-boot application
+
+
