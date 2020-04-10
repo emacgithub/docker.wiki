@@ -4,7 +4,7 @@ When a developer creates a Dockerfile it is used to create a docker image.  A do
 
 ![](images/docker-architecture.png)
 
-1. Dockerfile builds a docker using docker build
-2. A Docker Container is created using docker run
+1. Dockerfile builds a docker image using 'docker build' command
+2. A Docker Container is created using the 'docker run' command
 3. Push the docker image to a repository like DockerHub or artifactory
 4. A docker pull from docker hub can be use to obtain the docker image in and environment to run the container using docker run 
