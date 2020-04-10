@@ -5,9 +5,11 @@ The docker image will contain a simple spring boot runnable jar
 ## Steps to create and run a docker image
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop) on your laptop
 
-2. Create a simple Spring-Boot app.  Refer to the [spring-boot repo](https://github.com/emacgithub/spring-boot2/wiki) to create.  We have a spring-boot app in this repo that was created using that repos documentation
+2. Create a simple Spring-Boot app.  
+   * Refer to the [spring-boot repo](https://github.com/emacgithub/spring-boot2/wiki) to create.  We have a spring-boot app in this repo that was created using that repos documentation
 
-3. Once spring boot app has been created, in the project directory run `./gradlew build`.  This will create an executable jar file for the spring boot application in the `build/libs` folder
+3. Once spring boot app has been created, in the project directory run `./gradlew build`.  
+   * This will create an executable jar file for the spring boot application in the `build/libs` folder
 
 4. Create a [Dockerfile](https://github.com/emacgithub/docker/wiki/Dockerfile) to build an image for the spring-boot application
 
