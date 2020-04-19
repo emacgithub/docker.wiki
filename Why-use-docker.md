@@ -1,0 +1,1 @@
+* Docker makes it easy to install and run software without worrying about setup and dependencies
