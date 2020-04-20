@@ -51,8 +51,8 @@
 ## Stop Commands
 | Command | Description | Example |
 | --- | --- | --- |
-| docker stop \<id\> |
-| docker kill \<name | id\>  | forcefully stops container if stop not working? |
+| docker stop \<id\> | Stops container gracefully
+| docker kill \<name | id\>  | forcefully stops container immediately |
 
 
 ## Log Commands
