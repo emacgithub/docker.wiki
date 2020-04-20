@@ -25,7 +25,7 @@
 ## Start Commands
 | Command | Description | Example |
 | --- | --- | --- |
-| docker start -a <container_id> | Starts a docker container |
+| docker start -a <container_id> | Starts a docker container.  `-a` will take the output from the container and print it to my terminal.  If omitted won't see any output |
 
 
 ## Run Commands
