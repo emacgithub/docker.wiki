@@ -20,7 +20,13 @@
 ## Create Commands
 | Command | Description | Example |
 | --- | --- | --- |
-| docker create <image_name> | Creates a docker container from the image but does not run it |
+| docker create <image_name> | Creates a docker container from the image but does not start it |
+
+## Start Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| docker start -a <container_id> | Starts a docker container |
+
 
 ## Run Commands
 `docker run` command does a `docker create`, which creates a container and a `docker start`, which starts a container
