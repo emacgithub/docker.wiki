@@ -71,7 +71,8 @@
 Runs commands inside a container that is already running.  For example.  `docker run redis` starts up redis but in order to run the redis-client you have to run `docker exec -it <redis_container_id> redis-client`
 | Command | Description | Example |
 | --- | --- | --- |
-| docker exec -it <container_id> <command> | executes a command inside a running container | * docker run redis (starts redis up) <br/> * docker exec <redis_container_id> redis-client (allows you to run redis client commands)
+| docker exec -it <container_id> <command> | executes a command inside a running container | *docker run redis (starts redis up) <br/> *docker exec <redis_container_id> redis-client (allows you to run redis client commands) |
+| docker exec -it <container_id> <bash \| sh> | put you in the container with a bash or shell prompt | Once you are in the shell prompt of say the redis container you can run `redis-cli` and you are in now able to run redis commands |
 
 ## MISC Commands
 | Command | Description | Example |
