@@ -42,6 +42,19 @@
 | docker stop \<id\> |
 | docker kill \<name | id\>  | forcefully stops container if stop not working? |
 
+
+## Log Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| docker logs \<container-name\> | checks the logs of a container |
+| docker logs -f \<container-name\> | checks the logs of a container live |
+
+## RMI Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| docker rmi \<image ID\> | removes docker image |
+| docker rmi -f \<image ID\> | \<image name\>  | removes container and image |
+
 ## MISC Commands
 | Command | Description | Example |
 | --- | --- | --- |
@@ -49,13 +62,9 @@
 | docker start -i \<container name \| id\> | starts container in interactive mode.  eg. puts u in bash shell |
 | docker rm \<id\> | delete container |
 | docker pull \<image name:tag\> | docker pull mysql | pulls the docker image for mysql from docker hub. No tag means it pulls the lastest version |
-| docker rmi \<image ID\> | removes docker image |
-| docker rmi -f \<image ID\> | \<image name\>  | removes container and image |
 | docker inspect \<image_name\> |
 | docker system prune -a | removes all containers and images |
 | docker stats \<container name \| id\> | displays memory and cpu stats |
-| docker logs \<container-name\> | checks the logs of a container |
-| docker logs -f \<container-name\> | checks the logs of a container live |
 | docker build --build-arg JAR_FILE=build/libs/*.jar -t \<docker_login_id\>/spring-boot-demo |
 | docker login -u "<docker_login_id>" | will be prompted for password |
 | docker push \<docker_login_id\>/spring-boot-demo:tagname | push a new version of the image.  replace tagname with versioning |
