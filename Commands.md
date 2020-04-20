@@ -18,6 +18,7 @@
 | docker image push <docker_login_id>/spring-boot-demo | push to docker hub: make sure you are signed in | make sure you create image with dockerhub id name |
 
 ## Run Commands
+`docker run` command does a `docker create` and a `docker start`
 | Command | Description | Example |
 | --- | --- | --- |
 | docker run -p 8080:8080 mycustomerprofile | runs docker container.  maps internal spring boot port 8080 to container port 8080 so it can be referenced |
