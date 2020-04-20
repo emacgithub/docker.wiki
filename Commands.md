@@ -68,7 +68,7 @@
 | docker rmi -f \<image ID\> | \<image name\>  | removes container and image |
 
 ## Exec Commands
-Run commands inside a container that is already running.  For example.  `docker run redis` starts up redis but in order to run the redis-client you have to run `docker exec -it <redis_container_id> redis-client`
+Runs commands inside a container that is already running.  For example.  `docker run redis` starts up redis but in order to run the redis-client you have to run `docker exec -it <redis_container_id> redis-client`
 | Command | Description | Example |
 | --- | --- | --- |
 | docker exec -it <container_id> <command> | executes a command inside a running container | * docker run redis (starts redis up) <br/> * docker exec <redis_container_id> redis-client (allows you to run redis client commands)
