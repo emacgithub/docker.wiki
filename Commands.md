@@ -29,7 +29,7 @@
 
 
 ## Run Commands
-`docker run` command does a `docker create`, which creates a container and a `docker start`, which starts a container
+`docker run` command does a `docker create <image_name>`, which creates a container and a `docker start -a <container_id>`, which starts a container
 | Command | Description | Example |
 | --- | --- | --- |
 | docker run -p 8080:8080 mycustomerprofile | runs docker container.  maps internal spring boot port 8080 to container port 8080 so it can be referenced |
