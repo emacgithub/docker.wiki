@@ -67,6 +67,11 @@
 | docker rmi \<image ID\> | removes docker image |
 | docker rmi -f \<image ID\> | \<image name\>  | removes container and image |
 
+## Exec Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| docker exec -it <container_id> <command> | executes a command inside a running container | * docker run redis (starts redis up) <br/> * docker exec <redis_container_id> redis-client (allows you to run redis client commands)
+
 ## MISC Commands
 | Command | Description | Example |
 | --- | --- | --- |
