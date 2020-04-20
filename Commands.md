@@ -17,6 +17,11 @@
 | docker images | shows all images installed |
 | docker image push <docker_login_id>/spring-boot-demo | push to docker hub: make sure you are signed in | make sure you create image with dockerhub id name |
 
+## Create Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| docker create <image_name> | Creates a docker container from the image but does not run it |
+
 ## Run Commands
 `docker run` command does a `docker create`, which creates a container and a `docker start`, which starts a container
 | Command | Description | Example |
