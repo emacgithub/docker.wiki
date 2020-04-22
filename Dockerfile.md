@@ -24,6 +24,6 @@
 * `CMD ["npm", "start"]` is the command that is executed in the WORKDIR to start our application.  We can override the CMD by passing in a different command from the command line by using `docker run -it <docker_id>/<image_name> sh`  This will override the CMD and instead of doing an `npm start` it will open a shell prompt in the container.
 
 ## Example 3 (Optimize rebuilds of image)
-   * Only do an npm install when package.json changes.  
-   * If we change a file like index.js the copy command will not be from cache and all calls after it will not be from cache either.
+   * This example shows how to build images as quickly as possible.  Assume we just want to make changes to files other than package.json.  When package.json changes we have to run npm install.  If it doesn't change we want to prevent npm install from happening.    
+   * If we change a file the copy command will not be from cache and all calls after it will not be from cache either.  However if we copy just the package.json by itself and then run the npm install command and finally do the copy all files command...Everything before the copy all files will be from cache as long as we don't touch package.json
    [[images/dockerfile-5.png]]
