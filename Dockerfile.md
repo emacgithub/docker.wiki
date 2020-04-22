@@ -22,3 +22,6 @@
 * `RUN npm install`.  Command that we want to run in the container.  This will run `npm install` in the WORKDIR. If no WORKDIR is specified it will run it in the container's root directory.  This will create a node_modules directory with all the dependencies downloaded into it.
 
 * `CMD ["npm", "start"]` is the command that is executed in the WORKDIR to start our application.  We can override the CMD by passing in a different command from the command line by using `docker run -it <docker_id>/<image_name> sh`  This will override the CMD and instead of doing an `npm start` it will open a shell prompt in the container.
+
+## Example 3 (Optimize rebuilds of image)
+   [[images/dockerfile-5.png]]
