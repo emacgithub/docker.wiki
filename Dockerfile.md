@@ -25,4 +25,5 @@
 
 ## Example 3 (Optimize rebuilds of image)
    * Only do an npm install when package.json changes.  
+   * If we change a file like index.js the copy command will not be from cache and all calls after it will not be from cache either.
    [[images/dockerfile-5.png]]
