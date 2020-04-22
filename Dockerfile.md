@@ -24,4 +24,5 @@
 * `CMD ["npm", "start"]` is the command that is executed in the WORKDIR to start our application.  We can override the CMD by passing in a different command from the command line by using `docker run -it <docker_id>/<image_name> sh`  This will override the CMD and instead of doing an `npm start` it will open a shell prompt in the container.
 
 ## Example 3 (Optimize rebuilds of image)
+   * Only do an npm install when package.json changes.  
    [[images/dockerfile-5.png]]
