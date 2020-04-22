@@ -11,7 +11,7 @@
 
 ## Example 2 (Node image)
 
-  [[images/dockerfile-1.png]]
+  [[images/dockerfile-4.png]]
 
 * `FROM node:alpine`.  This will pull down a base image of node version alpine.  alpine usually means the lightest weight version of something.  The bare minimum to run so it is does not take a lot of space.
 
