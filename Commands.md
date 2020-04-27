@@ -99,6 +99,8 @@ Docker compose commands must be run in the same directory that the docker-compos
 | docker-compose up -d | starts all services in detached mode |
 | docker-compose ps | same as docker ps |
 | docker-compose down | stops all the services |
+| docker-compose build | rebuilds the container images defined in the docker-compose.yml file |
+| docker-compose up --build | same as docker-compose build |
 
 ## Docker Volume Commands
 | Command | Description | Example |
