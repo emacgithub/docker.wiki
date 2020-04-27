@@ -91,6 +91,7 @@ Runs commands inside a container that is already running.  For example.  `docker
 
 
 ## Docker Compose Commands
+Docker compose commands must be run in the same directory that the docker-compose.yml file is located
 | Command | Description | Example |
 | --- | --- | --- |
 | docker-compose -v  | docker compose version. | 
