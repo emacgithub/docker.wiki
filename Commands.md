@@ -52,7 +52,7 @@
 | Command | Description | Example |
 | --- | --- | --- |
 | docker stop \<id\> | Stops container gracefully
-| docker kill \<name | id\>  | forcefully stops container immediately |
+| docker kill \<name \| id\>  | forcefully stops container immediately |
 
 
 ## Log Commands
